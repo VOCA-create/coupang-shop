@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(node -e \"const bcrypt = require\\('C:/Users/dkdla/OneDrive/Desktop/ting/node_modules/bcryptjs'\\); bcrypt.hash\\('4183', 12\\).then\\(h => console.log\\(h\\)\\)\")",
+      "Bash(npm run:*)",
+      "Bash(node -e ':*)",
+      "Bash(del \"C:/Users/dkdla/OneDrive/Desktop/ting/app/api/debug-auth/route.ts\")"
+    ]
+  }
+}
